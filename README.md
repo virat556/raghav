@@ -6,7 +6,7 @@ Welcome to my GitHub profile!
 - **Name:** Raghvendra Singh
 - **Email:** raghavendrasingh59918@gmail.com
 - **Current Course:** BBA General
-- **Also Pursuing:** Bgxc
+- **Also Pursuing:** Bgc
 
 ## 🎓 Academic Background
 | Qualification | Score / Status |
